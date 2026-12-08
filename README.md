@@ -64,4 +64,4 @@ sha256sum -c Oregon_Trail_A8_v110_SHA256.txt
 
 Original OREGON creators: Don Rawitsch, Bill Heinemann and Paul Dillenberger. The January 1978 BASIC listing was published in *Creative Computing*, May/June 1978. The 1985 design was developed at MECC under R. Philip Bouchard. Further historical references are included in the game and source.
 
-This is an independent Atari adaptation, not an official MECC product. No open-source license has been assigned to this package. Original names, game designs, reference artwork and other third-party materials may be subject to rights held by their respective owners. Review permissions before making the repository public or redistributing it. See [RIGHTS.md](RIGHTS.md).
+This is an independent Atari adaptation, not an official MECC product. No open-source license has been assigned to this package. Original names, game designs, reference artwork and other third-party materials may be subject to rights held by their respective owners. See [RIGHTS.md](RIGHTS.md).
