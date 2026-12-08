@@ -1,0 +1,4 @@
+PASS bank 0 brown building, PMG flag, cleanup, independent SPACE/RETURN event paths, hunt cancellation, exact victory asset/date, score screen
+PASS bank 127 brown building, PMG flag, cleanup, independent SPACE/RETURN event paths, hunt cancellation, exact victory asset/date, score screen
+PASS bank 0 final overland mile to victory screen and summary
+PASS bank 127 final overland mile to victory screen and summary

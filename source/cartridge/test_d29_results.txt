@@ -1,0 +1,35 @@
+PASS bank 0 region 4 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS bank 0 region 8 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS bank 0 region 4 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS bank 0 region 8 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS flash score save and cold reload 0
+PASS bank 127 region 4 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS bank 127 region 8 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS bank 127 region 4 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS bank 127 region 8 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS flash score save and cold reload 127
+PASS tree 32 scanlines and green/brown 4
+PASS sprite pixel shots 4 310 1610
+PASS terrain silhouette shots 4
+PASS exact bullet rendering on both hidden pages 4
+PASS horizontal firing at barrel height 4
+PASS additional directional trajectories 4 616
+PASS hunter movement pixel overlap 4 81
+PASS tree 32 scanlines and green/brown 8
+PASS sprite pixel shots 8 272 1648
+PASS terrain silhouette shots 8
+PASS exact bullet rendering on both hidden pages 8
+PASS horizontal firing at barrel height 8
+PASS additional directional trajectories 8 616
+PASS hunter movement pixel overlap 8 81
+All collision tests passed
+PASS actual placed obstacle maps 4
+PASS obstacle trajectories hpclump 34 126
+PASS obstacle trajectories hpspecial 25 135
+PASS actual placed obstacle maps 8
+PASS obstacle trajectories hmclump 34 126
+PASS obstacle trajectories hmspecial 35 125
+PASS bank 0 exact approved viewer artwork, all PMG masks and registers, map, arrival date, overlay cleanup and scores
+PASS bank 127 exact approved viewer artwork, all PMG masks and registers, map, arrival date, overlay cleanup and scores
+PASS bank 0 : introduction, all 7 chapter links, all article pages, SPACE, BACKSPACE, FIRE and SELECT edges, ESC, graphical return
+PASS bank 127 : introduction, all 7 chapter links, all article pages, SPACE, BACKSPACE, FIRE and SELECT edges, ESC, graphical return

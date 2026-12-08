@@ -1,0 +1,5 @@
+THE OREGON TRAIL v0.7.3 — layout polish
+Based on v0.7.2. Boot ATR or MaxFlash CAR on 64K XL/XE, BASIC disabled.
+Travel event dialogue: text cannot overwrite right-hand frame; injured-ox message is split over two lines. Acknowledgment uses next row, preserving all three interior lines.
+Landmark artwork: original descriptions are word-wrapped to 38 columns, displayed below the existing title/date on the same screen. Five footer rows, full artwork dimensions unchanged. SPACE or RETURN returns directly to the menu (or victory at final location). Disk errors still fall back to text. Map title, last stop and prompt are centered based on their actual length. Wagon-loading captions also centered. All asset sectors (278 onward) identical to v0.7.2.
+Build: python pack_disk.py; python pack_cart.py (outputs in parent folder). Targeted tests: python polish073_test.py; python polish073_test.py --cart. CPU/OS mock tests only; actual video timing and visibility of new footer need verification in Altirra. No complete journey retest.

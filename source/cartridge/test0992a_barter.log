@@ -1,0 +1,3 @@
+PASS boot bank 0: all 14 offer texts, 28 accept/decline outcomes, 2 no-offer outcomes identical inventory outcomes, correct sentence direction
+PASS boot bank 127: all 14 offer texts, 28 accept/decline outcomes, 2 no-offer outcomes identical inventory outcomes, correct sentence direction
+PASS exact ROM comparison: 462 changed bytes, journal and Mainframe unchanged

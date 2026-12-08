@@ -1,0 +1,3 @@
+PASS boot bank 0: all 14 offer texts, 28 accept/decline outcomes, 2 no-offer outcomes identical except heading
+PASS boot bank 127: all 14 offer texts, 28 accept/decline outcomes, 2 no-offer outcomes identical except heading
+PASS exact ROM comparison: 49 changed bytes, journal and Mainframe unchanged

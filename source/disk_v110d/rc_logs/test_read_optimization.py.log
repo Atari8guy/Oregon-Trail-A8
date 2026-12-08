@@ -1,0 +1,4 @@
+PASS 17 landmark sequence: total SIO commands 1624 -> 944, identity reads 726 -> 46 (41.9% fewer commands)
+PASS transient compressed-stream read failure: same sector retried after media verification, no prompt, exact bitmap
+PASS wrong disk between picture loads triggers swap prompt; subsequent bitmap exact
+exit=0

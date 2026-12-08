@@ -1,0 +1,16 @@
+cartstart = $0700
+readrange = $0780
+readnext = $0786
+readlowzero = $07C1
+readrom = $07C9
+writecopy = $07E8
+writedest = $07EB
+sectorok = $0801
+destok = $0812
+cartscreen = $0828
+editorname = $088C
+mainframe_enter = $0890
+mainframe_return = $08A0
+cartboot = $A000
+copyresident = $A00E
+cartinit = $A023

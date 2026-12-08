@@ -1,0 +1,7 @@
+PASS boot via four sectors, resident game, disk reader, editor and score load
+PASS disk writes, cold reboot, score and grave, backup mirrors, no asset writes
+PASS recovery from corrupted primary records
+PASS write-protected data disk does not change data
+PASS Mainframe exact payload, instructions, purchases, travel, ESC return, session scores and history
+PASS graphical title and occupation menu
+exit=0

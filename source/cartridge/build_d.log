@@ -1,0 +1,11 @@
+/mnt/data/dwork/make_walla_art.py:82: DeprecationWarning: Image.Image.getdata is deprecated and will be removed in Pillow 14 (2027-10-15). Use get_flattened_data instead.
+  r=list(pixels.getdata());packed=bytes((r[i]<<6)|(r[i+1]<<4)|(r[i+2]<<2)|r[i+3] for i in range(0,len(r),4));mapb=b[:128]+packed
+Walla artwork 23 sectors; map detour added
+Hunting overlay: 3193 bytes
+Internal cartridge staging image: 133120 bytes; not a playable disk distribution.
+Rafting overlay: 3607 bytes
+22 article pages plus chapter menu; chapter starts: [1, 5, 7, 9, 13, 16, 19]
+assembled 17910 0x65f6
+Victory asset: 31 sectors
+Oregon_Trail_A8_v099d.car: type 42, 1048576 ROM bytes, checksum 0E0FEAE5
+Oregon_Trail_A8_v099d_MaxFlash_New.car: type 75, 1048576 ROM bytes, checksum 0E0FEAE5

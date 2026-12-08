@@ -1,0 +1,4 @@
+PASS single-drive auto detection, wrong-media rejection, boot and score load; prompts: ['wrong', 2]
+PASS single-drive score and grave writes, mirror, cold boot, no writes to boot disk
+PASS single-drive write protection
+PASS single-drive Mainframe travel, ESC return, history, score retention; swaps: [2, 1, 2, 1, 2]

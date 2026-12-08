@@ -1,0 +1,2 @@
+PASS boot bank 0 unlock mask 0x7ff scores, cold reboot, engravings, interrupted write, read-only, corruption, rollover, full, unchanged game region
+PASS boot bank 127 unlock mask 0x7fff scores, cold reboot, engravings, interrupted write, read-only, corruption, rollover, full, unchanged game region

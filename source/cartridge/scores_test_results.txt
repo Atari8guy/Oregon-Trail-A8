@@ -1,0 +1,4 @@
+PASS bank 0 automatic write, readback, cold restart, high-score screen, engraving
+PASS bank 0 read-only, absent, corrupt, foreign, swapped disk
+PASS bank 127 automatic write, readback, cold restart, high-score screen, engraving
+PASS bank 127 read-only, absent, corrupt, foreign, swapped disk

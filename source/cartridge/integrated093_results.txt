@@ -1,0 +1,3 @@
+PASS 0 landing loss 309 survivors 3
+PASS 127 miss loss 1077 survivors 3
+PASS overland choice and font restoration

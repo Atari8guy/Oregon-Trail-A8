@@ -1,0 +1,2 @@
+PASS dual-drive wrong-media and transient sector failure, retry same sector and save to correct media
+exit=0

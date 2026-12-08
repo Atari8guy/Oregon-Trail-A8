@@ -1,0 +1,3 @@
+PASS bank 0 entry, exact loaded payload, amber video, purchases, travel, ESC, session scores, history, death, replay, NO, graphical menu
+PASS bank 127 entry, exact loaded payload, amber video, purchases, travel, ESC, session scores, history, death, replay, NO, graphical menu
+PASS full successful mainframe journey and NO return, seed 1

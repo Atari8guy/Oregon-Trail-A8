@@ -1,0 +1,16 @@
+PASS bank 0 hunt pacing: 73 sightings / 20 hunts {60: 11, 20: 56, 200: 6}
+PASS bank 0 72 capacity cases incl 1970 + 100/200 = 2000, award 30
+PASS bank 0 full hunt result shows 30 lb; 15 lb normal daily ration after return
+PASS bank 0 river 1 depth distribution {1: 16, 2: 16, 3: 16, 4: 16} same-day cached; rainfall +3
+PASS bank 0 river 2 depth distribution {1: 16, 2: 16, 3: 16, 4: 16} same-day cached; rainfall +3
+PASS bank 0 river 9 depth distribution {20: 16, 21: 16, 22: 16, 23: 16} same-day cached; rainfall +3
+PASS bank 0 river 12 depth distribution {6: 16, 7: 16, 8: 16, 9: 16} same-day cached; rainfall +3
+PASS bank 0 arrival date and summary DMA/flash transition [(16915, 0, 0), (35106, 0, 0), (35247, 0, 0), (32711, 0, 0), (6113, 0, 0)]
+PASS bank 127 hunt pacing: 73 sightings / 20 hunts {60: 11, 20: 56, 200: 6}
+PASS bank 127 72 capacity cases incl 1970 + 100/200 = 2000, award 30
+PASS bank 127 full hunt result shows 30 lb; 15 lb normal daily ration after return
+PASS bank 127 river 1 depth distribution {1: 16, 2: 16, 3: 16, 4: 16} same-day cached; rainfall +3
+PASS bank 127 river 2 depth distribution {1: 16, 2: 16, 3: 16, 4: 16} same-day cached; rainfall +3
+PASS bank 127 river 9 depth distribution {20: 16, 21: 16, 22: 16, 23: 16} same-day cached; rainfall +3
+PASS bank 127 river 12 depth distribution {6: 16, 7: 16, 8: 16, 9: 16} same-day cached; rainfall +3
+PASS bank 127 arrival date and summary DMA/flash transition [(16915, 0, 0), (35106, 0, 0), (35247, 0, 0), (32711, 0, 0), (6113, 0, 0)]

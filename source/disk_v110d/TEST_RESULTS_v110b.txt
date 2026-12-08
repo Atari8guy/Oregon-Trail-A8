@@ -1,0 +1,6 @@
+PASS binary comparison: only loader, unused legacy hunting sectors, menu label, disk I/O overlays and new data marker differ from the frozen ROM/data layout.
+PASS dual-drive boot, score and grave writes, cold reboot, backup recovery, write protection, Mainframe instructions/travel/ESC, history, graphical title.
+PASS single-drive automatic selection, wrong media rejection, scores and grave saves, cold reboot, write protection, Mainframe instructions/travel/ESC, history.
+PASS dual-drive wrong-media recovery and transient sector read retry.
+PASS both modes: all 17 landmark palettes and decoded bitmaps, 17 map positions, Walla Walla, victory, both hunting region fonts and overlay.
+Pending: real Altirra/1050 testing, full disk journeys and rafting, load time optimization. All tests were CPU/OS models, not cycle-accurate emulator tests.

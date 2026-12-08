@@ -1,0 +1,10 @@
+PASS bank 0 region 4 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS bank 0 region 8 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS bank 0 region 4 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS bank 0 region 8 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS flash score save and cold reload 0
+PASS bank 127 region 4 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS bank 127 region 8 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS bank 127 region 4 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS bank 127 region 8 real ROM loads, normal spawn rolls, 8 directions, carry limit, one-day return
+PASS flash score save and cold reload 127

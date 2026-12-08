@@ -1,0 +1,4 @@
+Disk bootstrap loads low and high code correctly.
+All 17 illustrations loaded, exact decoded bitmaps and palettes; display restored.
+All 17 map marker positions, footer, exact bitmap and return paths verified.
+Disk read error restores display.

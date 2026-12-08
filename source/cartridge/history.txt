@@ -1,0 +1,64 @@
+# Introduction
+Few games can say they shaped both a generation's childhood and the idea that computers belong in classrooms. The Oregon Trail began as a classroom experiment on a teletype in 1971. It was rebuilt for the Apple II, reinvented in 1985, and expanded through the CD-ROM era of the 1990s, and it became the most successful educational game ever made.
+
+# Mainframe Roots (1971–1979)
+In the fall of 1971, Don Rawitsch, a history senior at Carleton College in Northfield, Minnesota, was student-teaching an eighth-grade American history class in Minneapolis. He had sketched a board game about westward migration. His roommates and fellow student teachers, Bill Heinemann and Paul Dillenberger, had programming experience and suggested making it a computer game instead. Rawitsch was due to start the unit in about two weeks, so the pair worked after hours to finish it. Rawitsch handled the design and history, and Heinemann and Dillenberger wrote the code.
+
+The result was roughly 800 lines of HP Time-Shared BASIC running on the school district's HP 2100 minicomputer. Students played through a teleprinter, with no screen; every turn was printed on paper. The game debuted to Rawitsch's class on December 3, 1971, and students were hooked. When the term ended, the three printed out the source code and removed the program from the system.
+
+In 1974 Rawitsch joined the Minnesota Educational Computing Consortium (MECC), a state agency that provided time-shared computing to Minnesota schools. With permission from his co-authors, he retyped the program and revised it using historical records. He tuned the odds of events to reflect what real emigrants had actually faced. MECC put it on its statewide mainframe network in 1975. At the release, the three creators were credited as the game's authors for the first time.
+
+# Arriving on the Apple II (1979–1984)
+In the late 1970s MECC began buying Apple II computers in bulk and reselling them to Minnesota schools at cost, and it went on to become the largest reseller of Apple IIs in the world. MECC converted many of its time-share programs to the new machine. John Cook adapted Oregon, which shipped in 1980 as part of the Elementary Volume 6 floppy disk.
+
+This first Apple II version kept almost all of the original's text and logic. Its big changes were a map showing the party's progress and graphical hunting in place of the typed shooting prompts. MECC later ported it to the Atari 8-bit (1983) and to the Commodore 64 and TRS-80 (1984) as part of its Expeditions package.
+
+# The 1985 Reinvention
+By 1982 commercial educational software was showing up in retail stores, and MECC wanted a product for the home market. In 1984 it assigned R. Philip Bouchard to lead a small team: John Krenz (lead programmer), Charolyn Kapplinger (lead artist), Shirley Keran (research), and Bob Granvin (programmer). Bouchard set three goals: keep whatever made the original magical, build a great home product, and target the Apple II.
+
+The team worked from October 1984 to July 1985, MECC's largest development effort up to that point. The result was a complete redesign rather than a port. Almost everything people now remember about The Oregon Trail came from this version: landmarks, river fords, named party members, tombstones, the general store, and dying of dysentery.
+
+# Struggles and Compromises on the Apple II
+The Apple II was a tight box to design for. It had 64K of RAM and no hard drive, and the game had to fit on one double-sided 5.25-inch floppy holding about 280K. Its graphics offered six colours at low resolution, and there was no mouse. Few households owned a joystick, so the game had to work from the keyboard. Those limits forced several trade-offs:
+
+- Structure. The original's fixed two-week turns gave way to about 16 landmark-to-landmark segments built from reusable modules. A 2,000-mile trail with unique scenery at every stop would never fit on the disk.
+
+- Automatic travel. Between landmarks the wagon moves on its own and stops only for events. Stopping every day would have meant roughly 150 halts per trip.
+
+- Hunting. The plan called for 11 animal types with four-frame animation, which needed 110 images, far more than memory could hold. Bouchard cut the animals to six and the animation to three frames, which brought the count down to 48 images.
+
+- Scaled-back features. The trading system ended up much simpler than Bouchard intended. River rafting was trimmed, and period music was dropped, partly because the Apple II had no volume control.
+
+The compromises worked. The 1985 game became MECC's flagship product and stayed that way for a decade.
+
+# The 1990s PC Era
+As schools and homes moved to IBM-compatibles and Macs, the 1985 design followed. A near-identical DOS version came out in 1990 and a black-and-white Macintosh version in 1991. The Oregon Trail Deluxe (1992) added mouse control and improved VGA graphics and sound on DOS and Mac, and a Windows version followed in 1993. The state of Minnesota had already sold MECC to private investors in 1991. By 1995 the franchise brought in about a third of MECC's roughly US$30 million in yearly revenue.
+
+Oregon Trail II, designed by Wayne Studer, arrived on CD-ROM in February 1995. It added the California and Mormon trails and much more detailed graphics. That October, SoftKey, a Toronto-founded software consolidator, agreed to buy MECC in a stock deal worth about US$370 million. SoftKey later renamed itself The Learning Company. A boxed 25th Anniversary edition came out in 1996, followed by the 3rd Edition in 1997 and 4th and 5th editions into the early 2000s. The new owners cared more about retail than classrooms, and MECC was shut down as a separate company in 1999.
+
+# Place in Gaming and Educational History
+The Oregon Trail has sold more than 65 million copies. In 2016 it joined Space Invaders, The Legend of Zelda, Sonic the Hedgehog, The Sims and Grand Theft Auto III in the World Video Game Hall of Fame at The Strong National Museum of Play. The museum calls it the longest-published and most successful educational game of all time.
+
+Its influence goes beyond sales. It showed that a simulation could teach by letting players make decisions and live with the results, an approach that later edutainment and serious games built on. It also helped put Apple IIs in classrooms across North America, at a time when school purchases were key to Apple's growth. The game began as a student teacher's two-week project and ended up as a shared cultural memory for a whole generation, the people who grew up hearing "You have died of dysentery."
+
+# Sources
+- R. Philip Bouchard, How I Managed to Design the Most Successful Educational Computer Game of All Time
+https://medium.com/the-philipendium/4626ea09e184
+
+- R. Philip Bouchard, Imagining the Apple II Version
+https://died-of-dysentery.com/stories/imagining-appleII.html
+
+- Smithsonian Magazine, The Forgotten History of The Oregon Trail
+https://www.smithsonianmag.com/history/forgotten-history-oregon-trail-how-it-was-made-180959851/
+
+- MNopedia, Oregon Trail (computer game)
+https://www.mnhs.org/mnopedia/search/index/thing/oregon-trail-computer-game
+
+- Wikipedia, The Oregon Trail (series)
+https://en.wikipedia.org/wiki/The_Oregon_Trail_(series)
+
+- Wikipedia, MECC
+https://en.wikipedia.org/wiki/MECC
+
+- The Strong National Museum of Play, The Oregon Trail — Inducted 2016
+https://www.museumofplay.org/games/the-oregon-trail/

@@ -1,0 +1,5 @@
+disk_scores.asm 427
+disk_graves.asm 476
+Oregon_Trail_A8_v110_D1_Boot.atr 133136 3e81ea1100b70ac6629a89f9325019bf8b70ae502320d2bce3845eb77e400c98
+Oregon_Trail_A8_v110_D2_Data.atr 133136 7ea89c3fb81bd0247a760f019282ef6a257fed04a2fc76943fc49aa69ccd53b0
+All other logical sectors byte-identical to v1.0; bitmap reader patch verified

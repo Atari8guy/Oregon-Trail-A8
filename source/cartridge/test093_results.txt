@@ -1,0 +1,27 @@
+PASS river 1 persistent conditions and risk thresholds
+PASS river 2 persistent conditions and risk thresholds
+PASS river 9 persistent conditions and risk thresholds
+PASS river 12 persistent conditions and risk thresholds
+PASS loss category 0
+PASS loss category 1
+PASS loss category 2
+PASS loss category 3
+PASS loss category 4
+PASS loss category 5
+PASS loss category 6
+PASS loss category 7
+PASS clamped inventories and named fatality
+PASS cartridge fork 0 9 1032
+PASS cartridge fork 127 8 989
+Classic intro: profession/help, edition return, party artwork and names, departure advice, store checkout, wagon loading and first river verified.
+Classic intro: profession/help, edition return, party artwork and names, departure advice, store checkout, wagon loading and first river verified.
+PASS: all 313 original text strings match trail.asm
+PASS: all 9 original text strings match hunt.asm
+PASS: 58 protected graphics assets match current manifest
+PASS: all packed landmark/map, PMG, party and inventory assets match disk
+CartCPU PASS ferry 1 days; rejected out-of-range RNG, declined unchanged, accepted wait plus crossing day
+CartCPU PASS ferry 2 days; rejected out-of-range RNG, declined unchanged, accepted wait plus crossing day
+CartCPU PASS ferry 3 days; rejected out-of-range RNG, declined unchanged, accepted wait plus crossing day
+CartCPU PASS ferry 4 days; rejected out-of-range RNG, declined unchanged, accepted wait plus crossing day
+CartCPU PASS ferry 5 days; rejected out-of-range RNG, declined unchanged, accepted wait plus crossing day
+CartCPU PASS ferry 6 days; rejected out-of-range RNG, declined unchanged, accepted wait plus crossing day

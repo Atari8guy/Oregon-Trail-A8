@@ -1,0 +1,19 @@
+PASS boot via four sectors, resident game, disk reader, editor and score load
+PASS disk writes, cold reboot, score and grave, backup mirrors, no asset writes
+PASS recovery from corrupted primary records
+PASS write-protected data disk does not change data
+PASS Mainframe exact payload, instructions, purchases, travel, ESC return, session scores and history
+PASS graphical title and occupation menu
+PASS single-drive auto detection, wrong-media rejection, boot and score load; prompts: ['wrong', 2]
+PASS single-drive score and grave writes, mirror, cold boot, no writes to boot disk
+PASS single-drive write protection
+PASS single-drive Mainframe travel, ESC return, history, score retention; swaps: [2, 1, 2, 1, 2]
+PASS all 17 landmark palettes and decoded bitmaps match approved native assets
+PASS all 17 map positions load and return
+PASS D2 Walla Walla and victory artwork decoding
+PASS hunting overlay and exact regional font, region 4
+PASS hunting overlay and exact regional font, region 8
+PASS exact rafting overlay loads without additional swap
+PASS exactly one swap after cold boot; zero additional swaps in every tested graphical sequence.
+All graphics tests passed; CPU/OS model, not emulator display or physical SIO.
+PASS dual-drive wrong-media and transient sector failure, retry same sector and save to correct media

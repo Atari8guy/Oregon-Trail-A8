@@ -1,0 +1,4 @@
+PASS type 42: exactly seven ROM bytes changed from RC
+PASS type 75: exactly seven ROM bytes changed from RC
+PASS bank 0 entry, exact loaded payload, amber video, purchases, travel, ESC, session scores, history, death, replay, NO, graphical menu
+PASS bank 127 entry, exact loaded payload, amber video, purchases, travel, ESC, session scores, history, death, replay, NO, graphical menu

@@ -1,0 +1,35 @@
+start 1800 1042 ir
+Health: GOOD
+Pace: Steady
+Rations: Filling
+Prepare your wagon for the journey.
+
+1. Continue on trail
+2. Check supplies
+3. Look at map
+4. Change pace
+5. Change food rations
+6. Stop to rest
+7. Attempt to trade
+8. Look around
+9. Buy supplies
+0. Talk to people
+Q. Abandon journey
+What is your choice? 
+landmark 1 miles 102 food 1630 cash 1042 alive 5
+landmark 2 miles 185 food 1540 cash 1042 alive 5
+landmark 3 miles 304 food 1435 cash 1042 alive 5
+landmark 4 miles 554 food 1575 cash 950 alive 5
+landmark 5 miles 640 food 1500 cash 950 alive 5
+landmark 6 miles 830 food 1465 cash 860 alive 5
+landmark 7 miles 932 food 1290 cash 860 alive 5
+landmark 8 miles 1057 food 1155 cash 860 alive 5
+landmark 10 miles 1219 food 1535 cash 635 alive 5
+landmark 11 miles 1276 food 1460 cash 635 alive 5
+landmark 12 miles 1458 food 1490 cash 499 alive 5
+landmark 13 miles 1572 food 1310 cash 499 alive 5
+landmark 14 miles 1732 food 1575 cash 278 alive 5
+landmark 17 miles 1787 food 1500 cash 278 alive 5
+landmark 15 miles 1907 food 1610 cash 128 alive 5
+PASS graphical journey, alternate forts and Barlow Road, final miles 2007 survivors 5 visited [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 17, 15]
+exit=0
