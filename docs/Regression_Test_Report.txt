@@ -1,0 +1,64 @@
+THE OREGON TRAIL A8 - v1.1 RELEASE CANDIDATE REGRESSION REPORT
+Baseline: user-approved v1.1d disk images. No game or disk engine changes.
+
+RESULTS
+PASS all six existing regression scripts: dual-drive boot/save/recovery,
+ single-drive detection and swapping, dual-drive failure recovery, all
+ landmark and overlay tests in each configuration, optimized reader.
+PASS reproducible build: both rebuilt ATR files identical to approved ATRs.
+ Builder compared mapped logical sectors to the v1.0 cartridge, except
+ the documented boot/swap/save code, menu label and bitmap reader patch.
+PASS all 17 landmark bitmaps and palettes, maps, Walla Walla and victory
+ artwork; both regional hunting fonts and rafting overlay loads.
+PASS four integrated Mainframe journeys from purchases to victory (2040
+ miles) and menu return: both drive configurations with modeled PAL and
+ NTSC flags. Seed 1, automated inputs, actual loaded 6502 code.
+PASS four integrated graphical journeys from new party and purchases to
+ the final score screen, with river crossings, repairs and fort purchases:
+ - single drive, PAL flag: Columbia raft, 1951 miles, 4 survivors
+ - dual drive, NTSC flag: Columbia raft, 1951 miles, 4 survivors
+ - single drive, NTSC flag: Bridger/Walla Walla/Barlow, 2007 miles, 5 survivors
+ - dual drive, PAL flag: Bridger/Walla Walla/Barlow, 2007 miles, 5 survivors
+ Each single-drive graphical journey asserted exactly one disk swap [2].
+ Raft joystick was scripted; both runs landed successfully after two hits.
+PASS independent Mainframe shooting harness: 520 modeled timing/skill/word
+ cases, 60 incorrect responses, 70 encounter consequences, 3 probability
+ boundaries; rollover, edited input and scroll timing checks.
+PASS disk persistence, cold reboot, mirrored score and tombstone records,
+ write protection, primary record corruption recovery and wrong-media
+ rejection. These are separate integration tests, not post-victory writes
+ driven by the full journey scripts (which stop at the score screen).
+PASS 1624 -> 944 simulated disk I/O commands for 17 landmark loads.
+
+LIMITATIONS
+All new checks were headless CPU execution with modeled OS, RNG, keyboard,
+ joystick, clock and disk I/O. PAL/NTSC flags exercise software paths; they
+ are not full ANTIC/GTIA video or physical timing emulation. No Altirra
+ session or real 1050 drive was available here. User previously approved
+ v1.1d; final physical compatibility and elapsed drive time remain unverified.
+ The journey scripts use one deterministic seed, not exhaustive game coverage.
+ No additional disk swaps were introduced. No new ATR version is necessary;
+ the RC package contains exact copies of the approved v1.1d images.
+ Keep your writable Disk 2 if it contains scores or tombstones.
+
+REPRODUCE (from disk_v110d in the source archive)
+python make_disk.py (writes fresh blank-save ATRs to parent; use a copy)
+python test_disk.py
+python test_single.py
+python test_dual_recovery.py
+python test_disk_assets.py
+python test_disk_assets.py --single
+python test_read_optimization.py
+python test_rc_journeys.py 50 single
+python test_rc_journeys.py 60 single
+python test_rc_journeys.py 50 dual
+python test_rc_journeys.py 60 dual
+python test_rc_graph.py single 50 1
+python test_rc_graph.py dual 60 1
+python test_rc_graph.py single 60 1 --alternate
+python test_rc_graph.py dual 50 1 --alternate
+(cd mainframe && python shooting_test.py)
+
+SHA-256 (approved and rebuilt identical)
+833b07fe31fb97fecfc6a96844066c5f206fc30bdc52800a2d4dea3b7c8c2e64  Oregon_Trail_A8_v110d_D1_Boot.atr
+7ea89c3fb81bd0247a760f019282ef6a257fed04a2fc76943fc49aa69ccd53b0  Oregon_Trail_A8_v110d_D2_Data.atr
